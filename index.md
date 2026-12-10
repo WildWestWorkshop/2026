@@ -14,7 +14,7 @@ subtitle: Artificial Intelligence Workshop on Inverse problem, Learning, imaging
   <span style="font-size: larger;">January 29–30, 2026</span>
 </p>
 
-<p class="text-center">Archive of the first AI WILD West workshop.</p>
+<p class="text-center"><strong style="color:#ad2831">Concluded !</strong></p>
 
 
 
