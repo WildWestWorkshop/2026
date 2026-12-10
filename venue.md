@@ -25,7 +25,7 @@ The workshop will take place at **CentraleSupélec - Rennes campus**
 Rennes offers a well-developed public transport network, making it easy to travel throughout the city. Transport in the city of Rennes is managed by the **STAR** company.  Where possible, we recommend the use of public transport.
 
 <p style="text-align: center;">
-  <img title="a title" alt="Rennes" src="/images/gare_rennes.jpg">
+  <img title="a title" alt="Rennes" src="{{ '/images/gare_rennes.jpg' | relative_url }}">
 </p>
 
 

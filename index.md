@@ -5,7 +5,6 @@
 layout: home
 title: AI WILD West 
 subtitle: Artificial Intelligence Workshop on Inverse problem, Learning, imaging & Data science in the West
-# <img style="display: block; margin: auto;" alt="Inserm" src="/images/logos/inserm.png"> 
 ---
 <p style="text-align: center;"> 
   <span style="font-size: larger;"><strong>CentraleSupélec, Rennes, France</strong></span>
@@ -14,6 +13,8 @@ subtitle: Artificial Intelligence Workshop on Inverse problem, Learning, imaging
 <p style="text-align: center;">
   <span style="font-size: larger;">January 29–30, 2026</span>
 </p>
+
+<p class="text-center">Archive of the first AI WILD West workshop.</p>
 
 
 
@@ -50,35 +51,35 @@ subtitle: Artificial Intelligence Workshop on Inverse problem, Learning, imaging
 <div class="slideshow-container">
 
   <div class="slide fade">
-    <img src="/images/supelec1.jpg" alt="CentraleSupélec">
+    <img src="{{ '/images/supelec1.jpg' | relative_url }}" alt="CentraleSupélec">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes8.jpg" alt="Place de la Mairie">
+    <img src="{{ '/images/rennes8.jpg' | relative_url }}" alt="Place de la Mairie">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes3.jpg" alt="République">
+    <img src="{{ '/images/rennes3.jpg' | relative_url }}" alt="République">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes7.jpg" alt="Saint Anne">
+    <img src="{{ '/images/rennes7.jpg' | relative_url }}" alt="Saint Anne">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes5.jpg" alt="Thabor ">
+    <img src="{{ '/images/rennes5.jpg' | relative_url }}" alt="Thabor ">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes4.jpg" alt="Rennes">
+    <img src="{{ '/images/rennes4.jpg' | relative_url }}" alt="Rennes">
   </div>
 
   <div class="slide fade">
-    <img src="/images/rennes6.jpg" alt="Mairie de Rennes">
+    <img src="{{ '/images/rennes6.jpg' | relative_url }}" alt="Mairie de Rennes">
   </div>
 
    <div class="slide fade">
-    <img src="/images/rennes2.jpg" alt="Place du parlement de Bretagne">
+    <img src="{{ '/images/rennes2.jpg' | relative_url }}" alt="Place du parlement de Bretagne">
   </div>
 
 
@@ -108,7 +109,7 @@ setInterval(showSlides, 6000);
 
 <!--
 <p style="text-align: center;">
-<img title="a title" alt="Rennes" src="/images/supelec1.jpg">
+<img title="a title" alt="Rennes" src="{{ '/images/supelec1.jpg' | relative_url }}">
 </p>
 -->
 <!--<div style="border:2px solid #ad2831; border-radius:10px; padding:1em; margin:2em 0 2em 0; font-size:0.9em; color:#555; text-align:justify;">-->
@@ -282,7 +283,7 @@ setInterval(showSlides, 6000);
 
 
 
-<center><img style="display: block; margin: auto;" alt="logos" src="/images/logos/logosSponsor.png"></center>
+<center><img style="display: block; margin: auto;" alt="logos" src="{{ '/images/logos/logosSponsor.png' | relative_url }}"></center>
 
 
 

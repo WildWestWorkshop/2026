@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Submission Registration
+title: Submission & Registration
 ---
 
 <h2 style="color: #ad2831;">Call for contributions -  Closed</h2>
@@ -28,39 +28,7 @@ However, other formats (A1 and/or landscape) are also acceptable and will not be
  Speakers must adhere to the time schedule.
 </div>
 
-<h2 style="color: #ad2831;">Registration with lunches -  Closed</h2>
-<div style="text-align:justify;padding:0;">
-Registration with lunches is now closed, as the maximum number of participants has been reached.
-<!--</div>
-<div style="text-align:justify;margin-top:0.5em;padding:0;">
-Contributors (authors and co-authors) may still register using a dedicated registration form, which has been sent to them by email.
-If some co-authors have not received the link (e.g. when only the corresponding author’s email was provided at submission), they are invited to contact the organizers <a href="mailto:aiwildwest.workshop@gmail.com">aiwildwest.workshop@gmail.com</a> to obtain the registration details.
-</div>-->
-<div style="text-align:justify;margin-top:0.5em;padding:0;">
-We kindly ask participants who have already registered but will not be able to attend to inform us as soon as possible, so that their place can be reallocated to other participants.
-To cancel your registration, please send an email to <a href="mailto:aiwildwest.workshop@gmail.com">aiwildwest.workshop@gmail.com</a> with your full name and the subject line “Registration Cancellation”.
-</div>
+## Registration is closed
 
-<h2 style="color: #ad2831;">Registration without lunches</h2>
-<div style="text-align:justify;padding:0;">
-Participants who wish to attend the workshop without lunches provided may still register via <a href="https://docs.google.com/forms/d/e/1FAIpQLSfpAYZ7iGzWfG2MeWgkJJhfjDsd-WdIbevg4AO5GRdRoP6m5g/viewform?usp=dialog">this form</a>.
-</div>
-<div style="text-align:justify;margin-top:0.5em;padding:0;">
-Please note that no lunches will be provided for this registration category, participants are expected to make their own arrangements.
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The first edition took place on January 29–30, 2026.
 
