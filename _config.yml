@@ -9,7 +9,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   The AI WILD West workshop aims at bringing together European teams working on inverse problem, machine learning in imaging.
   
   
-baseurl: "/ai-wild-west-2026"
+baseurl: "/2026"
 
 navbar-links:
   About: "/"
